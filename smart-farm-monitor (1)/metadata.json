@@ -1,0 +1,5 @@
+{
+  "name": "Smart Farm Monitor",
+  "description": "A real-time dashboard for monitoring soil moisture, temperature, and humidity with automated alerts and a farm-green theme.",
+  "requestFramePermissions": ["notifications"]
+}
